@@ -23,6 +23,18 @@ artifacts = [
     {"id": "A12", "path": f"{E}/data/school-search.csv", "title": "Arappor tntenders mirror: department/org facet inventory (141 orgs)", "sha256": None},
     {"id": "A13", "path": f"{E}/tender-slice/se-rd-full.jsonl", "title": "Full SE-(RD) tender estate dump — 47,070 records, 2020-2023 (mirror capture)", "sha256": None},
     {"id": "A14", "path": f"{E}/tender-slice/pull.log", "title": "Pull run log — 471 pages, 1 req/sec courtesy throttle", "sha256": None},
+    {"id": "A15", "path": f"{E}/study-pdfs/rise-wp-22-112-singh-romero-muralidharan.pdf", "title": "RISE WP 22/112 — Singh, Romero & Muralidharan (Sep 2022): COVID-19 learning loss and recovery, ITK evaluation", "sha256": None},
+    {"id": "A16", "path": f"{E}/study-pdfs/singh-romero-muralidharan-itk-nber-w30552.pdf", "title": "NBER WP 30552 — earlier working-paper version of the ITK study", "sha256": None},
+    {"id": "A17", "path": f"{E}/study-pdfs/singh-romero-muralidharan-itk-jhr-forthcoming.pdf", "title": "Journal of Human Resources (published version) — ITK study with attendee-selection caveat", "sha256": None},
+    {"id": "A18", "path": f"{E}/study-pdfs/betthauser-2023-nhb-learning-covid.pdf", "title": "Betthäuser, Bach-Mortensen & Engzell (2023), Nature Human Behaviour — global meta-analysis of COVID learning deficits (d = −0.14, 42 studies, 15 countries)", "sha256": None},
+    {"id": "A19", "path": f"{E}/study-pdfs/aser-2024-report.pdf", "title": "ASER (Rural) 2024 — full report; Tamil Nadu recovery signal (27.6 MB, ~470 pp)", "sha256": None},
+    {"id": "A20", "path": f"{E}/study-pdfs/worldbank-learning-recovery-acceleration-2023.pdf", "title": "World Bank (2023) 'From Learning Recovery to Acceleration' — cites ITK as the scalable remediation case", "sha256": None},
+    {"id": "A15", "path": f"{E}/study-pdfs/rise-wp-22-112-singh-romero-muralidharan.pdf", "title": "RISE WP 22/112 — Singh, Romero & Muralidharan, 'COVID-19 Learning Loss and Recovery: Panel Data Evidence from India' (Sep 2022): ITK attendee effects 0.17σ math / 0.09σ Tamil; value-added attribution ≈24% of cohort recovery", "sha256": None},
+    {"id": "A16", "path": f"{E}/study-pdfs/singh-romero-muralidharan-itk-nber-w30552.pdf", "title": "NBER Working Paper 30552 — earlier version of the ITK panel study (55pp)", "sha256": None},
+    {"id": "A17", "path": f"{E}/study-pdfs/singh-romero-muralidharan-itk-jhr-forthcoming.pdf", "title": "Journal of Human Resources published version of the ITK study (peer-reviewed; ~200,000 volunteers; attendee-selection caveat discussed)", "sha256": None},
+    {"id": "A18", "path": f"{E}/study-pdfs/betthauser-2023-nhb-learning-covid.pdf", "title": "Betthäuser, Bach-Mortensen & Engzell, Nature Human Behaviour 7:375–385 (2023) — meta-analysis of 42 studies/15 countries: global learning deficit Cohen's d = −0.14, persists over time", "sha256": None},
+    {"id": "A19", "path": f"{E}/study-pdfs/aser-2024-report.pdf", "title": "ASER (Rural) 2024 Full Report — Tamil Nadu recovery signal in reading/arithmetic vs 2022; adequacy not achieved", "sha256": None},
+    {"id": "A20", "path": f"{E}/study-pdfs/worldbank-learning-recovery-acceleration-2023.pdf", "title": "World Bank, 'From Learning Recovery to Acceleration' (2023) — cites ITK as the scalable volunteer-led remediation model", "sha256": None},
 ]
 
 ledger = {
@@ -56,6 +68,14 @@ ledger["claims"] = [
      "artifacts": ["A10", "A11"], "tier": "mirror-data"},
     {"id": "C8", "claim": "The full SE-(RD) estate is 47,070 records (2020: 21, 2021: 2,590, 2022: 23,736, 2023: 20,723), 100% status=Finalized, 100% carrying bid_summary_link.",
      "artifacts": ["A13", "A14"], "tier": "mirror-data"},
+    {"id": "C14", "claim": "The peer-reviewed ITK panel study attributes ~24% of cohort-level learning recovery to the programme, with attendee effects of 0.17σ (math) / 0.09σ (Tamil); published in Journal of Human Resources with the attendee-selection caveat.",
+     "artifacts": ["A15", "A16", "A17"], "tier": "study"},
+    {"id": "C15", "claim": "Globally, pandemic learning deficits averaged Cohen's d = −0.14 across 42 studies in 15 countries and persisted over time — recovery elsewhere also fell short of restoring pre-pandemic progress.",
+     "artifacts": ["A18"], "tier": "study"},
+    {"id": "C16", "claim": "ASER 2024 documents Tamil Nadu's recovery signal in reading and arithmetic versus 2022, while national adequacy remained unmet (Grade 3: 23.4% read Grade 2 text nationally).",
+     "artifacts": ["A19"], "tier": "survey"},
+    {"id": "C17", "claim": "The World Bank's global guidance ('From Learning Recovery to Acceleration', 2023) presents ITK as the scalable volunteer-led remediation case — the programme's model circulates in multilateral guidance independently of any Tamil Nadu lending.",
+     "artifacts": ["A20"], "tier": "official-study"},
 ]
 
 with open("LEDGER.json", "w") as f:

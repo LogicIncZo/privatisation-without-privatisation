@@ -88,6 +88,78 @@
       "path": "evidence/tender-slice/pull.log",
       "title": "Pull run log \u2014 471 pages, 1 req/sec courtesy throttle",
       "sha256": "33c660193cb034ae42dd1d0ff68d1c549141d8800bfd6106f650898f515c9bc3"
+    },
+    {
+      "id": "A15",
+      "path": "evidence/study-pdfs/rise-wp-22-112-singh-romero-muralidharan.pdf",
+      "title": "RISE WP 22/112 \u2014 Singh, Romero & Muralidharan (Sep 2022): COVID-19 learning loss and recovery, ITK evaluation",
+      "sha256": "65456772c8ec590e46eafca486fdb8ceffe7169970ada521bab975197ab7d8b6"
+    },
+    {
+      "id": "A16",
+      "path": "evidence/study-pdfs/singh-romero-muralidharan-itk-nber-w30552.pdf",
+      "title": "NBER WP 30552 \u2014 earlier working-paper version of the ITK study",
+      "sha256": "f72429c207e52e26e961aa08632c1f506a08952698b77c13b921759b06f6f8f6"
+    },
+    {
+      "id": "A17",
+      "path": "evidence/study-pdfs/singh-romero-muralidharan-itk-jhr-forthcoming.pdf",
+      "title": "Journal of Human Resources (published version) \u2014 ITK study with attendee-selection caveat",
+      "sha256": "31c2729962f091d4632d3f869ed3eebee2ccc7478d4584fc5e28bde02c4857e9"
+    },
+    {
+      "id": "A18",
+      "path": "evidence/study-pdfs/betthauser-2023-nhb-learning-covid.pdf",
+      "title": "Betth\u00e4user, Bach-Mortensen & Engzell (2023), Nature Human Behaviour \u2014 global meta-analysis of COVID learning deficits (d = \u22120.14, 42 studies, 15 countries)",
+      "sha256": "a4ddb42d53da83167f2a462a1287d41512089f897093f6303b0092a037e926fc"
+    },
+    {
+      "id": "A19",
+      "path": "evidence/study-pdfs/aser-2024-report.pdf",
+      "title": "ASER (Rural) 2024 \u2014 full report; Tamil Nadu recovery signal (27.6 MB, ~470 pp)",
+      "sha256": "2b87a481d58656f0079f927cc9be7dc0a630b99e471128184915ab3b5cfe30ad"
+    },
+    {
+      "id": "A20",
+      "path": "evidence/study-pdfs/worldbank-learning-recovery-acceleration-2023.pdf",
+      "title": "World Bank (2023) 'From Learning Recovery to Acceleration' \u2014 cites ITK as the scalable remediation case",
+      "sha256": "1a4251849687b353b5a431197073082b46f9f805fa4d5be559ca54bc63b4738d"
+    },
+    {
+      "id": "A15",
+      "path": "evidence/study-pdfs/rise-wp-22-112-singh-romero-muralidharan.pdf",
+      "title": "RISE WP 22/112 \u2014 Singh, Romero & Muralidharan, 'COVID-19 Learning Loss and Recovery: Panel Data Evidence from India' (Sep 2022): ITK attendee effects 0.17\u03c3 math / 0.09\u03c3 Tamil; value-added attribution \u224824% of cohort recovery",
+      "sha256": "65456772c8ec590e46eafca486fdb8ceffe7169970ada521bab975197ab7d8b6"
+    },
+    {
+      "id": "A16",
+      "path": "evidence/study-pdfs/singh-romero-muralidharan-itk-nber-w30552.pdf",
+      "title": "NBER Working Paper 30552 \u2014 earlier version of the ITK panel study (55pp)",
+      "sha256": "f72429c207e52e26e961aa08632c1f506a08952698b77c13b921759b06f6f8f6"
+    },
+    {
+      "id": "A17",
+      "path": "evidence/study-pdfs/singh-romero-muralidharan-itk-jhr-forthcoming.pdf",
+      "title": "Journal of Human Resources published version of the ITK study (peer-reviewed; ~200,000 volunteers; attendee-selection caveat discussed)",
+      "sha256": "31c2729962f091d4632d3f869ed3eebee2ccc7478d4584fc5e28bde02c4857e9"
+    },
+    {
+      "id": "A18",
+      "path": "evidence/study-pdfs/betthauser-2023-nhb-learning-covid.pdf",
+      "title": "Betth\u00e4user, Bach-Mortensen & Engzell, Nature Human Behaviour 7:375\u2013385 (2023) \u2014 meta-analysis of 42 studies/15 countries: global learning deficit Cohen's d = \u22120.14, persists over time",
+      "sha256": "a4ddb42d53da83167f2a462a1287d41512089f897093f6303b0092a037e926fc"
+    },
+    {
+      "id": "A19",
+      "path": "evidence/study-pdfs/aser-2024-report.pdf",
+      "title": "ASER (Rural) 2024 Full Report \u2014 Tamil Nadu recovery signal in reading/arithmetic vs 2022; adequacy not achieved",
+      "sha256": "2b87a481d58656f0079f927cc9be7dc0a630b99e471128184915ab3b5cfe30ad"
+    },
+    {
+      "id": "A20",
+      "path": "evidence/study-pdfs/worldbank-learning-recovery-acceleration-2023.pdf",
+      "title": "World Bank, 'From Learning Recovery to Acceleration' (2023) \u2014 cites ITK as the scalable volunteer-led remediation model",
+      "sha256": "1a4251849687b353b5a431197073082b46f9f805fa4d5be559ca54bc63b4738d"
     }
   ],
   "claims": [
@@ -159,6 +231,40 @@
         "A14"
       ],
       "tier": "mirror-data"
+    },
+    {
+      "id": "C14",
+      "claim": "The peer-reviewed ITK panel study attributes ~24% of cohort-level learning recovery to the programme, with attendee effects of 0.17\u03c3 (math) / 0.09\u03c3 (Tamil); published in Journal of Human Resources with the attendee-selection caveat.",
+      "artifacts": [
+        "A15",
+        "A16",
+        "A17"
+      ],
+      "tier": "study"
+    },
+    {
+      "id": "C15",
+      "claim": "Globally, pandemic learning deficits averaged Cohen's d = \u22120.14 across 42 studies in 15 countries and persisted over time \u2014 recovery elsewhere also fell short of restoring pre-pandemic progress.",
+      "artifacts": [
+        "A18"
+      ],
+      "tier": "study"
+    },
+    {
+      "id": "C16",
+      "claim": "ASER 2024 documents Tamil Nadu's recovery signal in reading and arithmetic versus 2022, while national adequacy remained unmet (Grade 3: 23.4% read Grade 2 text nationally).",
+      "artifacts": [
+        "A19"
+      ],
+      "tier": "survey"
+    },
+    {
+      "id": "C17",
+      "claim": "The World Bank's global guidance ('From Learning Recovery to Acceleration', 2023) presents ITK as the scalable volunteer-led remediation case \u2014 the programme's model circulates in multilateral guidance independently of any Tamil Nadu lending.",
+      "artifacts": [
+        "A20"
+      ],
+      "tier": "official-study"
     }
   ]
 }

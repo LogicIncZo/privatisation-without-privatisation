@@ -1,0 +1,52 @@
+{
+ "GO156-ITK": {
+  "url": "https://www.tn.gov.in/documents/godocumentsanction_Illam_Thedi_Kalvi.pdf",
+  "snapshot": null,
+  "ts": null
+ },
+ "GO105-EE": {
+  "url": "https://www.tn.gov.in/go.php?dep_id=Mjg%3D&year=MjAyNw%3D%3D",
+  "snapshot": null,
+  "ts": null
+ },
+ "MadhiAR": {
+  "url": "https://www.madhifoundation.org.in/uploads/Madhi-AR-2024-25.pdf",
+  "snapshot": null,
+  "ts": null
+ },
+ "tnschools-EMIS": {
+  "url": "https://tnschools.gov.in/",
+  "snapshot": "http://web.archive.org/web/20261017112620/https://www.tnschools.gov.in/",
+  "ts": "20261017112620"
+ },
+ "tnsed-EE": {
+  "url": "https://tnschools.gov.in/ennum-ezhuthum/",
+  "snapshot": "http://web.archive.org/web/20240615073010/https://tnschools.gov.in/ennum-ezhuthum//",
+  "ts": "20240615073010"
+ },
+ "ASER2024": {
+  "url": "https://asercentre.org/wp-content/uploads/2022/12/ASER_2024_Final-Report_13_2_24.pdf",
+  "snapshot": "http://web.archive.org/web/20260726212222/https://asercentre.org/wp-content/uploads/2022/12/ASER_2024_Final-Report_13_2_24.pdf",
+  "ts": "20260726212222"
+ },
+ "RISEWP": {
+  "url": "https://riseprogramme.org/sites/default/files/2022-09/COVID-19_Learning_Loss_Recovery_Panel_Data_Evidence_India.pdf",
+  "snapshot": "http://web.archive.org/web/20250320015544/https://riseprogramme.org/sites/default/files/2022-09/COVID-19_Learning_Loss_Recovery_Panel_Data_Evidence_India.pdf",
+  "ts": "20250320015544"
+ },
+ "NatureHB": {
+  "url": "https://www.nature.com/articles/s41562-022-01506-4.pdf",
+  "snapshot": "http://web.archive.org/web/20251106191107/https://www.nature.com/articles/s41562-022-01506-4.pdf",
+  "ts": "20251106191107"
+ },
+ "GatesMadhi": {
+  "url": "https://www.gatesfoundation.org/about/committed-grants",
+  "snapshot": null,
+  "ts": null
+ },
+ "dfitracDPL": {
+  "url": "https://documents1.worldbank.org/curated/en/756441656370903135/pdf/India-Second-Tamil-Nadu-Housing-Sector-Strengthening-Program-Development-Policy-Loan.pdf",
+  "snapshot": null,
+  "ts": null
+ }
+}
