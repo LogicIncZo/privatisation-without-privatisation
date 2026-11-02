@@ -1,0 +1,74 @@
+{
+  "paper": "WP-2026-01",
+  "generated": "2026-11-02",
+  "hash_file": "SHA256SUMS.txt",
+  "claims": [
+    {
+      "finding": "F1 \u2014 School recognition scam (CCB/ED allegations)",
+      "artifacts": [
+        "go-set/GO105-2025-EE-extension.pdf"
+      ],
+      "claim_level": "prosecution's case; news-sourced figures"
+    },
+    {
+      "finding": "F2 \u2014 SSA/PM SHRI fund standoff",
+      "artifacts": [
+        "worldbank/tn-dpl2.pdf"
+      ],
+      "claim_level": "official; central releases from press (AU2747)"
+    },
+    {
+      "finding": "F3 \u2014 SEP drafting interference (Nesan resignation)",
+      "artifacts": [],
+      "claim_level": "named press statements; no RTI yet"
+    },
+    {
+      "finding": "F4 \u2014 TRB/TET stock-vs-flow",
+      "artifacts": [],
+      "claim_level": "assembly answers via press"
+    },
+    {
+      "finding": "F5 \u2014 OPS/TAPS arc",
+      "artifacts": [],
+      "claim_level": "press + government statements"
+    },
+    {
+      "finding": "F6 \u2014 Uma Mageswari suspension (speech chilling)",
+      "artifacts": [],
+      "claim_level": "press-documented incident"
+    },
+    {
+      "finding": "F7 \u2014 ITK/EE learning recovery",
+      "artifacts": [
+        "go-set/GO156-2021-ITK-sanction.pdf",
+        "go-set/GO105-2025-EE-extension.pdf",
+        "dossier-sources/Madhi-AR-2024-25.pdf"
+      ],
+      "claim_level": "RISE WP-22/112 (external evaluation) + ASER 2024"
+    },
+    {
+      "finding": "F8 \u2014 Philanthro-outsourcing (Madhi/CSF/TFI/Gates)",
+      "artifacts": [
+        "dossier-sources/Madhi-AR-2024-25.pdf",
+        "dossier-sources/tt-ee.json",
+        "go-set/GO105-2025-EE-extension.txt"
+      ],
+      "claim_level": "G.O. + annual report + Gates grant page"
+    },
+    {
+      "finding": "F9 \u2014 Data spine (EMIS\u2192UMIS\u2192TNSDC\u2192DBT)",
+      "artifacts": [
+        "tender-slice/se-rd-full.jsonl"
+      ],
+      "claim_level": "IT Policy Note + absent-procurement finding"
+    },
+    {
+      "finding": "Annexure E1 \u2014 SED full tender estate (47,070 records)",
+      "artifacts": [
+        "tender-slice/se-rd-full.jsonl",
+        "tender-slice/pull.log"
+      ],
+      "claim_level": "our dataset; Arappor mirror + tntenders.gov.in"
+    }
+  ]
+}

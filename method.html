@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method & claim discipline · WP-2026-01</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<div class="brand">Aram · WP-2026-01</div>
+<nav>
+<a href="index.html">Paper</a>
+<a href="assessment.html">Assessment</a>
+<a href="evidence.html">Evidence</a>
+<a href="method.html" class="active">Method</a>
+<a href="replies.html">Right of Reply</a>
+</nav></div></header>
+<main class="wrap narrow">
+<h1>Method &amp; claim discipline</h1>
+<p class="standfirst">Every figure in this paper and its dossiers is registered against a tiered source system. Where a claim cannot be sourced, the paper says so — absence of acknowledgment is documented as a finding, never silently converted into an accusation.</p>
+
+<h2>Source tiers</h2>
+<table>
+<tr><th>Tag</th><th>Meaning</th><th>Examples in this paper</th></tr>
+<tr><td><code>[official]</code></td><td>Government order, budget line, assembly answer, official portal</td><td>G.O. (Ms) 156/2021 (ITK), UDISE+ tables, Samagra Shiksha release figures (Parliament answers)</td></tr>
+<tr><td><code>[audit]</code></td><td>CAG / local fund audit / external evaluation</td><td>RISE WP 22/112 (Singh–Romero–Muralidharan); ASER 2022/2024</td></tr>
+<tr><td><code>[press]</code></td><td>Named press reporting, linked in the evidence ledger</td><td>The Hindu, The News Minute, The Wire (Kalra), South First</td></tr>
+<tr><td><code>[allegation]</code></td><td>Prosecution / police / court record — <em>claims, not established facts</em></td><td>CCB FIR and arrest records in the recognition-scam dossier</td></tr>
+<tr><td><code>[our inference]</code></td><td>Desk interpretation, argued in text and tagged in line</td><td>Mechanism claims; the silent-pilot register</td></tr>
+</table>
+
+<h2>Verification protocol</h2>
+<ol>
+<li><strong>Data first.</strong> The tender slice is machine-pulled from the volunteer-run tntenders.arappor.org mirror at ≤1 request/second with an honest User-Agent (their courtesy rules, followed to the letter — no bulk pulls of tntenders.gov.in). Full corpus: 47,070 records, sha256-ledgered.</li>
+<li><strong>Documents over adjectives.</strong> Government orders are cited by number and date; budget figures by fiscal year and rupee value; every web claim by URL in the evidence ledger.</li>
+<li><strong>Negative results are published.</strong> The World Bank non-finding (no WB education financing to TN school education in the tenure) is documented with the desk query that established it — because a popular misattribution stopped early is worth more than a correction later.</li>
+<li><strong>Prosecution records stay allegations.</strong> The scam dossiers use "alleged", "according to the CCB", "on the prosecution's case" — the arrest is a fact; the racket is a charge. The structural argument reads even the allegation-only record as diagnostic of the gate's value.</li>
+<li><strong>Right of reply is part of the paper.</strong> Six questions, published before any public campaign use. Officials' answers will be posted verbatim on this site.</li>
+</ol>
+
+<h2>What this paper is not</h2>
+<ul>
+<li>Not an account of established corruption: one minister's arrest is sub judice; the paper reports the prosecution's claims as claims.</li>
+<li>Not a partisan document: central-government fund blockade, the Governor's survey interventions, and prior-regime discipline machinery are graded on the same scale.</li>
+<li>Not affiliated with Arappor Iyakkam: the desk borrows their data-driven methodology and credits their mirror and campaigns by name wherever used.</li>
+</ul>
+
+<h2>Reproduce it</h2>
+<p>The full evidence pack is on this site: the 47,070-record tender slice, the World Bank program documents, the G.O. set, the dossier sources. All hashed in <a href="evidence.html">SHA256SUMS.txt</a>. Scripts and queries ship in the project archive.</p>
+</main>
+<footer><div class="wrap">WP-2026-01 · Aram desk · <a href="index.html">Paper</a> · <a href="evidence.html">Evidence</a> · <a href="replies.html">Right of reply</a></div></footer>
+</body>
+</html>
